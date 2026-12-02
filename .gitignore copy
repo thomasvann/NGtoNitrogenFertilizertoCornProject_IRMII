@@ -1,0 +1,11 @@
+# Generated output (rerun scripts to rebuild)
+output/
+
+# Excel lock files
+~$*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
